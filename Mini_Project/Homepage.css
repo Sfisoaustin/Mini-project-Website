@@ -1,0 +1,366 @@
+/* General body styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: white;
+	
+}
+ .event{
+            font-size: 4rem;
+            color: blue; /* Custom color (orange-red) */
+            font-family: 'Arial', sans-serif;
+            text-align: left;
+            letter-spacing: 3px;
+            margin-top: 20px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Adds shadow */
+        }
+		
+.intro{
+    font-size: 1.2rem;
+    color: #333;
+    margin: 20px auto;
+    width: 80%; 
+    text-align: left;
+    padding: 15px;
+    margin-top: -60px;
+    margin-left: -10px;     
+   }
+   
+/* Main container that holds all the forms */
+.all {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.all-all {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* Each form container style */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    border-radius: 8px;
+    width: 30%;
+	margin-left: 30px;
+}
+.container1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: light blue;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    border-radius: 8px;
+    width: 30%;
+	margin-left: 30px;
+}
+
+/* Image styling */
+.imgBx img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Form title styling */
+h1.form-title, h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* Input fields style */
+.input-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+/* Search Bar Styles */
+
+.search-container {
+    width: 100%;
+    padding: 20px;
+   
+    display: flex;
+    justify-content: center;
+	margin-top:150px;
+}
+
+#searchBar {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+#searchButton {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-left: 10px;
+}
+
+#searchButton:hover {
+    background-color: #0056b3;
+}
+.seeMore-container{
+	justify-content: right;
+}
+#seeMoreButton {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-left: 1150px;
+	
+}
+
+#seeMoreButton:hover {
+    background-color: #0056b3;
+}
+.watchMore-container{
+	justify-content: right;
+}
+#watchMoreButton {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-left: 1130px;
+	
+}
+
+#watchMoreButton:hover {
+    background-color: #0056b3;
+}
+
+/* Style for the Sign-Up Button */
+.signup-container {
+    display: flex;
+    justify-content: right;
+    margin: 20px 0;
+	margin-top:-200px;
+}
+#signUpButton {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#signUpButton:hover {
+    background-color: #218838;
+}
+.modal{
+	justify-content: right;
+}
+
+/* Navigation Bar Styles */
+.navbar {
+    width: 100%;
+    background-color: #007BFF;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	margin-top:-20px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar li {
+    margin: 0 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    padding: 14px 20px;
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background-color: #575757;
+    color: #fff;
+    transition: background-color 0.3s;
+}
+/* About Section */
+.about-section {
+    padding: 50px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.about-section h3 {
+    font-size: 1.8rem;        /* Sub-heading font size */
+    margin-top: 30px;         /* Space above each sub-heading */
+    margin-bottom: 15px;      /* Space below each sub-heading */
+    color: #555;              /* Slightly lighter text color for sub-headings */
+}
+
+/* Paragraph and List Styles */
+.about-section p {
+    font-size: 1.1rem;        /* Increase font size for better readability */
+    line-height: 1.6;         /* Set line height for paragraph spacing */
+    max-width: 800px;         /* Limit paragraph width */
+    margin: 0 auto 20px;      /* Center text and add space below */
+    color: #666;              /* Medium gray text color */
+}
+
+/*-----------------------------------------Contact Me------------------------------------*/
+
+.contact-section {
+    padding: 60px 20px;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+
+.contact-content{
+	color: white;
+	justify-content: center;
+}
+.content-right{
+	flex-basis: 60%;
+	margin-top: 50px;
+	margin-right: 50px;
+	
+}
+
+.btn.btn2{
+	display: inline-block;
+	color: white;
+	width: 100px;
+	padding: 10px;
+	margin: 20px 5px;
+	text-align: center;
+	border-radius: 25px;
+	color: white;
+	border: 2px;
+	font-size: 20px;
+	cursor: pointer;
+	font-weight: 600;
+	background-color: grey;
+	font-size: 18px;
+	
+}
+.content-right .form1{
+	width: 50%;
+	
+	
+}
+.form1 input, form textarea{
+	width: 100%;
+	border: 0;
+	outline: none;
+	background: white;
+	padding: 15px;
+	margin: 15px 0;
+	color: black;
+	font-size: 18px;
+	border-radius: 6px;
+	margin-right: 50px;
+	border-color: #007BFF;
+}
+.form1{
+	justify-content: center;
+    align-items: center;
+}
+.form1 btn2{
+	padding: 14px 60px;
+	font-size: 18px;
+	margin-top: 20px;
+	cursor: pointer;
+	margin-right: 50px;
+}
+.sub-titlee{
+	margin-top: 100px;
+	color: black;
+	text-align: center;
+	margin-top: 20px;
+}
+/* Contact Details */
+.contact-details {
+    margin-bottom: 40px;
+    color: #555;
+    font-size: 1.1rem;
+	
+}
+
+.contact-details p {
+    margin-bottom: 10px;
+}
+.social-icons{
+	margin-top: 10px;
+	
+}
+.social-icons a{
+	text-decoration: none;
+	font-size: 30px;
+	margin-right: 15px;
+	color: black;
+	display: inline-block;
+	transition: transform(0.5s)
+}
+.social-icons a:hover{
+	color: blue;
+	transform: translateY(-5px);
+}
+
+#sendMessage{
+	padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}

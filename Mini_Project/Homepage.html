@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<title>Homepage</title>
+	<link rel="stylesheet" href="Homepage.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+	
+</head>
+<body>
+
+<h1 class="event">EventStar</h1>
+<p class="intro">We organize amazing events that bring people together. Our goal is to create memorable experiences for our attendees.</p>
+<nav class="navbar">
+    <ul>
+        <li><a href="Homepage.html">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+		 <li><a href="#contact-me">Contact Us</a></li>
+    </ul>
+</nav>
+<div class="signup-container">
+	<p>Sign up to catch up with us</p>
+    <button id="signUpButton">Sign Up</button>
+	
+</div>
+
+<div class="search-container">
+    <form id="searchForm">
+        <input type="text" id="searchBar" placeholder="Search for an event or an artist..." name="search" required>
+        <button type="submit" id="searchButton">Search</button>
+    </form>
+</div>
+
+
+
+
+<h1>Recently Featured events</h1>
+<div class="all">
+	<div class="container" id="Event">
+	<form>
+		<div class="imgBx">
+					
+					<img src="Images/WhatsApp Image 2024-09-17 at 21.56.50_992e0fb0.jpg" height="300" width="300">
+					
+					<h2>COTTON FEST</h2>
+					<p><br>TICKET:<br>R120
+					</P>
+					
+					<button id="ViewEventButton" type="button">View Event</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	<div class="container" id="Details" style="display:none;">
+		<form>
+		<h2>DISCRIPTION</h2>
+					<p><br>DATE:<br>30 NOVEMBER 2024
+						<br>VANUE:<br>MBOMBELA STADIUM
+						<br>TIME:<br>13:00 TILL LATE
+					</p>
+					
+				<button id="TicketButton" type="button">Register and Purchase Ticket</button>
+	
+		</form>
+	</div>
+	
+	<div class="container" id="Register" style="display:none;">
+	<h1 class="form-title">Register for this event and purchase a ticket</h1>
+		<form method="post" action="registrations.php">
+		
+		<div class="input-group">
+	
+		<input type="text" name="fName" id="fName" placeholder="First Name" required>
+		<label for="fName">Enter your first Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="text" name="lName" id="lName" placeholder="Last Name" required>
+		<label for="lName">Enter your last Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Enter your Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+                <input type="tel" name="phone" id="phone" placeholder="Phone Number" required>
+                <label for="phone">Enter your phone number</label>
+            </div>
+	
+		<button id="ConfirmButton" type="Submit">Confirm</button>
+		</form>
+	</div>
+	
+
+	<div class="container" id="Event1">
+	<form>
+		<div class="imgBx">
+					<a href="#">
+					<img src="Images/livee.jpeg" height="300" width="300">
+					</a>
+					<h2>LIVE MUSIC CONCERT</h2>
+					<p><br>TICKET:<br>R100
+					</P>
+					
+					<button id="ViewEventButton1" type="button">View Event</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	<div class="container" id="Details1" style="display:none;">
+		<form>
+		<h2>COTTON FEST</h2>
+					<p><br>DATE:<br>30 NOVEMBER 2024
+						<br>VANUE:<br>MBOMBELA STADIUM
+						<br>TIME:<br>13:00 TILL LATE
+					</p>
+					
+				<button id="TicketButton1" type="button">Register and Purchase Ticket</button>
+	
+		</form>
+	</div>
+	
+	<div class="container" id="Register1" style="display:none;">
+	<h1 class="form-title">Register for this event and purchase a ticket</h1>
+		<form method="post" action="registrations.php">
+		
+		<div class="input-group">
+	
+		<input type="text" name="fName" id="fName" placeholder="First Name" required>
+		<label for="fName">Enter your first Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="text" name="lName" id="lName" placeholder="Last Name" required>
+		<label for="lName">Enter your last Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Enter your Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="password" name="password" id="password" placeholder="Password" required>
+		<label for="password">Enter phone number</label>
+	
+	</div>
+	
+		<button id="ConfirmButton1" type="Submit">Confirm</button>
+		</form>
+	</div>
+	
+	
+	<div class="container" id="Event2">
+	<form>
+		<div class="imgBx">
+					<a href="#">
+					<img src="Images/swimm.jpeg" height="300" width="300">
+					</a>
+					<h2>SPRING WELCOMING</h2>
+					<p><br>TICKET:<br>R80
+					</P>
+					
+					<button id="ViewEventButton2" type="button">View Event</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	<div class="container" id="Details2" style="display:none;">
+		<form>
+		<h2>COTTON FEST</h2>
+					<p><br>DATE:<br>30 NOVEMBER 2024
+						<br>VANUE:<br>MBOMBELA STADIUM
+						<br>TIME:<br>13:00 TILL LATE
+					</p>
+					
+				<button id="TicketButton2" type="button">Register and Purchase Ticket</button>
+	
+		</form>
+	</div>
+	
+	<div class="container" id="Register2" style="display:none;">
+	<h1 class="form-title">Register for this event and purchase a ticket</h1>
+		<form method="post" action="registrations.php">
+		
+		<div class="input-group">
+	
+		<input type="text" name="fName" id="fName" placeholder="First Name" required>
+		<label for="fName">Enter your first Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="text" name="lName" id="lName" placeholder="Last Name" required>
+		<label for="lName">Enter your last Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Enter your Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="password" name="password" id="password" placeholder="Password" required>
+		<label for="password">Enter phone number</label>
+	
+	</div>
+	
+		<button id="ConfirmButton2" type="Submit">Confirm</button>
+		</form>
+	</div>
+	
+
+	<div class="container" id="Event3">
+	<form>
+		<div class="imgBx">
+					<a href="#">
+					<img src="Images/shuu.jpeg" height="300" width="300">
+					</a>
+					<h2>DAYLIGHT SUMMER EVENT</h2>
+					<p><br>TICKET:<br>R150
+					</P>
+					
+					<button id="ViewEventButton3" type="button">View Event</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	<div class="container" id="Details3" style="display:none;">
+		<form>
+		<h2>COTTON FEST</h2>
+					<p><br>DATE:<br>30 NOVEMBER 2024
+						<br>VANUE:<br>MBOMBELA STADIUM
+						<br>TIME:<br>13:00 TILL LATE
+					</p>
+					
+				<button id="TicketButton3" type="button">Register and Purchase Ticket</button>
+	
+		</form>
+	</div>
+	
+	<div class="container" id="Register3" style="display:none;">
+	<h1 class="form-title">Register for this event and purchase a ticket</h1>
+		<form method="post" action="registrations.php">
+		
+		<div class="input-group">
+	
+		<input type="text" name="fName" id="fName" placeholder="First Name" required>
+		<label for="fName">Enter your first Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="text" name="lName" id="lName" placeholder="Last Name" required>
+		<label for="lName">Enter your last Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Enter your Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="password" name="password" id="password" placeholder="Password" required>
+		<label for="password">Enter phone number</label>
+	
+	</div>
+	
+		<button id="ConfirmButton3" type="Submit">Confirm</button>
+		</form>
+	</div>
+	
+	<div class="container" id="Event4">
+	<form>
+		<div class="imgBx">
+					
+					<img src="Images/hang.jpeg" height="300" width="300">
+					
+					<h2>THE HANGOUT NST</h2>
+					<p><br>TICKET:<br>R100
+					</P>
+					
+					<button id="ViewEventButton4" type="button">View Event</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	<div class="container" id="Details4" style="display:none;">
+		<form>
+		<h2>COTTON FEST</h2>
+					<p><br>DATE:<br>30 NOVEMBER 2024
+						<br>VANUE:<br>MBOMBELA STADIUM
+						<br>TIME:<br>13:00 TILL LATE
+					</p>
+					
+				<button id="TicketButton4" type="button">Register and Purchase Ticket</button>
+	
+		</form>
+	</div>
+	
+	<div class="container" id="Register4" style="display:none;">
+	<h1 class="form-title">Register for this event and purchase a ticket</h1>
+		<form method="post" action="registrations.php">
+		
+		<div class="input-group">
+	
+		<input type="text" name="fName" id="fName" placeholder="First Name" required>
+		<label for="fName">Enter your first Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="text" name="lName" id="lName" placeholder="Last Name" required>
+		<label for="lName">Enter your last Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Enter your Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+                <input type="tel" name="phone" id="phone" placeholder="Phone Number" required>
+                <label for="phone">Enter your phone number</label>
+            </div>
+	
+		<button id="ConfirmButton4" type="Submit">Confirm</button>
+		</form>
+	</div>
+	
+	
+	
+</div>
+
+<div class="all">
+	<div class="container" id="Event">
+	<form>
+		<div class="imgBx">
+					
+					<img src="Images/summer.jpg" height="300" width="300">
+					
+					<h2>SUMMER BLAZE</h2>
+					<p><br>TICKET:<br>R150
+					</P>
+					
+					<button id="ViewEventButton" type="button">View Event</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	<div class="container" id="Details" style="display:none;">
+		<form>
+		<h2>COTTON FEST</h2>
+					<p><br>DATE:<br>30 NOVEMBER 2024
+						<br>VANUE:<br>MBOMBELA STADIUM
+						<br>TIME:<br>13:00 TILL LATE
+					</p>
+					
+				<button id="TicketButton" type="button">Register and Purchase Ticket</button>
+	
+		</form>
+	</div>
+	
+	<div class="container" id="Register" style="display:none;">
+	<h1 class="form-title">Register for this event and purchase a ticket</h1>
+		<form method="post" action="registrations.php">
+		
+		<div class="input-group">
+	
+		<input type="text" name="fName" id="fName" placeholder="First Name" required>
+		<label for="fName">Enter your first Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="text" name="lName" id="lName" placeholder="Last Name" required>
+		<label for="lName">Enter your last Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Enter your Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+                <input type="tel" name="phone" id="phone" placeholder="Phone Number" required>
+                <label for="phone">Enter your phone number</label>
+            </div>
+	
+		<button id="ConfirmButton" type="Submit">Confirm</button>
+		</form>
+	</div>
+	
+
+	<div class="container" id="Event1">
+	<form>
+		<div class="imgBx">
+					<a href="#">
+					<img src="Images/sjava.jpeg" height="300" width="300">
+					</a>
+					<h2>SJAVA ONE MAN SHOW</h2>
+					<p><br>TICKET:<br>R130
+					</P>
+					
+					<button id="ViewEventButton1" type="button">View Event</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	<div class="container" id="Details1" style="display:none;">
+		<form>
+		<h2>COTTON FEST</h2>
+					<p><br>DATE:<br>30 NOVEMBER 2024
+						<br>VANUE:<br>MBOMBELA STADIUM
+						<br>TIME:<br>13:00 TILL LATE
+					</p>
+					
+				<button id="TicketButton1" type="button">Register and Purchase Ticket</button>
+	
+		</form>
+	</div>
+	
+	<div class="container" id="Register1" style="display:none;">
+	<h1 class="form-title">Register for this event and purchase a ticket</h1>
+		<form method="post" action="">
+		
+		<div class="input-group">
+	
+		<input type="text" name="fName" id="fName" placeholder="First Name" required>
+		<label for="fName">Enter your first Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="text" name="lName" id="lName" placeholder="Last Name" required>
+		<label for="lName">Enter your last Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Enter your Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="password" name="password" id="password" placeholder="Password" required>
+		<label for="password">Enter phone number</label>
+	
+	</div>
+	
+		<button id="ConfirmButton1" type="Submit">Confirm</button>
+		</form>
+	</div>
+	
+	
+	<div class="container" id="Event2">
+	<form>
+		<div class="imgBx">
+					<a href="#">
+					<img src="Images/fammers.jpg" height="300" width="300">
+					</a>
+					<h2>FARMERS MARKET</h2>
+					<p><br>TICKET:<br>R120
+					</P>
+					
+					<button id="ViewEventButton2" type="button">View Event</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	<div class="container" id="Details2" style="display:none;">
+		<form>
+		<h2>COTTON FEST</h2>
+					<p><br>DATE:<br>30 NOVEMBER 2024
+						<br>VANUE:<br>MBOMBELA STADIUM
+						<br>TIME:<br>13:00 TILL LATE
+					</p>
+					
+				<button id="TicketButton2" type="button">Register and Purchase Ticket</button>
+	
+		</form>
+	</div>
+	
+	<div class="container" id="Register2" style="display:none;">
+	<h1 class="form-title">Register for this event and purchase a ticket</h1>
+		<form method="post" action="">
+		
+		<div class="input-group">
+	
+		<input type="text" name="fName" id="fName" placeholder="First Name" required>
+		<label for="fName">Enter your first Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="text" name="lName" id="lName" placeholder="Last Name" required>
+		<label for="lName">Enter your last Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Enter your Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="password" name="password" id="password" placeholder="Password" required>
+		<label for="password">Enter phone number</label>
+	
+	</div>
+	
+		<button id="ConfirmButton2" type="Submit">Confirm</button>
+		</form>
+	</div>
+	
+
+	<div class="container" id="Event3">
+	<form>
+		<div class="imgBx">
+					<a href="#">
+					<img src="Images/marathon.jpeg" height="300" width="300">
+					</a>
+					<h2>MPUMALANGA MARATHON</h2>
+					<p><br>TICKET:<br>R120
+					</P>
+					
+					<button id="ViewEventButton3" type="button">View Event</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	<div class="container" id="Details3" style="display:none;">
+		<form>
+		<h2>COTTON FEST</h2>
+					<p><br>DATE:<br>30 NOVEMBER 2024
+						<br>VANUE:<br>MBOMBELA STADIUM
+						<br>TIME:<br>13:00 TILL LATE
+					</p>
+					
+				<button id="TicketButton3" type="button">Register and Purchase Ticket</button>
+	
+		</form>
+	</div>
+	
+	<div class="container" id="Register3" style="display:none;">
+	<h1 class="form-title">Register for this event and purchase a ticket</h1>
+		<form method="post" action="">
+		
+		<div class="input-group">
+	
+		<input type="text" name="fName" id="fName" placeholder="First Name" required>
+		<label for="fName">Enter your first Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="text" name="lName" id="lName" placeholder="Last Name" required>
+		<label for="lName">Enter your last Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Enter your Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="password" name="password" id="password" placeholder="Password" required>
+		<label for="password">Enter phone number</label>
+	
+	</div>
+	
+		<button id="ConfirmButton3" type="Submit">Confirm</button>
+		</form>
+	</div>
+	
+	<div class="container" id="Event4">
+	<form>
+		<div class="imgBx">
+					
+					<img src="Images/Picnic.jpeg" height="300" width="300">
+					
+					<h2>PICNIC KUZIN KBN</h2>
+					<p><br>TICKET:<br>R120
+					</P>
+					
+					<button id="ViewEventButton4" type="button">View Event</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	<div class="container" id="Details4" style="display:none;">
+		<form>
+		<h2>COTTON FEST</h2>
+					<p><br>DATE:<br>30 NOVEMBER 2024
+						<br>VANUE:<br>MBOMBELA STADIUM
+						<br>TIME:<br>13:00 TILL LATE
+					</p>
+					
+				<button id="TicketButton4" type="button">Register and Purchase Ticket</button>
+	
+		</form>
+	</div>
+	
+	<div class="container" id="Register4" style="display:none;">
+	<h1 class="form-title">Register for this event and purchase a ticket</h1>
+		<form method="post" action="">
+		
+		<div class="input-group">
+	
+		<input type="text" name="fName" id="fName" placeholder="First Name" required>
+		<label for="fName">Enter your first Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<input type="text" name="lName" id="lName" placeholder="Last Name" required>
+		<label for="lName">Enter your last Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Enter your Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+                <input type="tel" name="phone" id="phone" placeholder="Phone Number" required>
+                <label for="phone">Enter your phone number</label>
+            </div>
+	
+		<button id="ConfirmButton4" type="Submit">Confirm</button>
+		</form>
+	</div>
+	
+	
+	
+</div>
+<div class="seeMore-container">
+	<button type="button" id="seeMoreButton">see more</button>
+</div>
+
+<h1>Watch live events and performances</h1>
+
+<div class="all">
+	<div class="container1" id="Event">
+	<form>
+		<div class="imgBx">
+					
+					<img src="Images/night.jpeg" height="300" width="300">
+					
+					<h2>Concert Night Live</h2>
+					
+					</P>
+					
+					<button id="Watch Live" type="button">Watch Now</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	
+
+	<div class="container1" id="Event1">
+	<form>
+		<div class="imgBx">
+					<a href="#">
+					<img src="Images/comedy.jpeg" height="300" width="300">
+					</a>
+					<h2>Comedy Special</h2>
+					
+					
+					
+					<button id="WatchLive" type="button">Watch Now</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	<div class="container1" id="Event2">
+	<form>
+		<div class="imgBx">
+					<a href="#">
+					<img src="Images/jazzz.jpeg" height="300" width="300">
+					</a>
+					<h2>Jazz Festival</h2>
+					
+					
+					<button id="WatchLive" type="button">Watch Now</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+	
+	<div class="container1" id="Event3">
+	<form>
+		<div class="imgBx">
+					<a href="#">
+					<img src="Images/konka.jpeg" height="300" width="300">
+					</a>
+					<h2>KONKA LIVE</h2>
+					
+					
+					<button id="WatchLive" type="button">Watch Now</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+
+	
+	<div class="container1" id="Event4">
+	<form>
+		<div class="imgBx">
+					
+					<img src="Images/blue.jpg" height="300" width="300">
+					
+					<h2>BLUE NIGHT MUSIC</h2>
+					
+					
+					<button id="WatchLive" type="button">Watch Now</button>
+		</div>
+
+	</form>
+	
+	</div>
+	
+</div>
+<div class="watchMore-container">
+	<button type="button" id="watchMoreButton">Watch more</button>
+</div>
+
+<div id="about" class="about-section">
+    <h2>About Us</h2>
+    <p>We organize amazing events that bring people together. Our goal is to create memorable experiences for our attendees.</p>
+
+<h3>Our Mission</h3>
+    <p>At EventStar, our mission is to create unforgettable experiences that bring people together through music, art, and culture. We believe in the power of live events to inspire and connect communities.</p>
+ <h3>Our Achievements</h3>
+    <p>We've had the honor of organizing over 1000 successful events across South Africa and have collaborated with top artists and performers in the industry. Some of our flagship events include COTTON ON, HANG OUT, and SUMMER BLAZE.</p>
+
+    <h3>Looking Ahead</h3>
+    <p>As we continue to grow, our goal is to expand to new locations and host even more innovative events that inspire creativity and connection. We're excited for what's to come and look forward to having you join us on this journey.</p>
+
+    <h3>Get Involved</h3>
+    <p>Whether you're an artist, a performer, or just someone looking to experience amazing events, we invite you to be part of our journey. Follow us on social media or sign up for our newsletter to stay updated on our upcoming events!</p>
+
+
+</div>
+
+<div id="contact-us">
+	
+	<div class="contact-section">
+		
+		<h1 class="sub-titlee">Contact us</h1>
+		
+		 <div class="contact-details">
+        <p><strong>Address:</strong> 123 Event Street, Mbombela, South Africa</p>
+        <p><strong>Phone:</strong> +27 123 456 7890</p>
+        <p><strong>Email:</strong> contact@eventstar.com</p>
+    </div>
+	
+		<div class="social-icons">
+		<a href=""><i class="fa-brands fa-facebook"></i></a>
+		<a href=""><i class="fa-brands fa-instagram"></i></a>
+		<a href=""><i class="fa-brands fa-twitter"></i></a>
+		<a href=""><i class="fa-brands fa-whatsapp"></i></a>
+		</div>
+		
+		<div class="content-right">
+			<form class="form1" action="contact.php" method="POST">
+				<input type="text" name="Name" placeholder="Your Name" required>
+				<input type="email" name="email" placeholder="Your Email" required>
+				<textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+				<button id="sendMessage" type="Submit">Send Message</button>
+			</form>
+		</div>
+		
+		</div>
+
+
+	</div>
+
+	</div>
+	
+
+</div>
+<script>
+  // Redirect to login page when the Sign Up button is clicked
+  document.getElementById("signUpButton").addEventListener("click", function() {
+    window.location.href = "login.html"; // Replace "login.html" with the actual login page URL
+  });
+</script>
+
+	<script src="Homepage.js"></script>
+	
+</body>
+</html>

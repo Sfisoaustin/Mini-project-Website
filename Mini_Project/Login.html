@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<title>Login</title>
+	<link rel="stylesheet" href="Loginn.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+
+<body>
+	
+<div class="welcome">
+	<p><h3>EventStar</h3></p>
+		
+	</div>
+	
+	<div class="container" id="LogIn">
+		<h1 class="form-title">Log In</h1>
+			<form method="post" action="Login.php">
+	
+	
+	<div class="input-group">
+	
+		<i class="fas fa-envelope"> </i>
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<i class="fas fa-lock"> </i>
+		<input type="password" name="password" id="password" placeholder="Password" required>
+		<label for="password">Password</label>
+	
+	</div>
+	
+		<p>
+		<a href="">Forgot password</a>
+		</p>
+		<a href="Form.html">
+		<input type="Submit" class="btn" value="Log In" name="LogIn">
+		</a>
+			</form>
+			
+
+	<div class="icons" >
+	
+	<i class="fab fa-google"> </i>
+	<i class="fab fa-facebook"> </i>
+	<i class="fab fa-apple"> </i>
+	</div>
+	
+	<div class="links">
+	
+	<p>Dont have account yet?</p>
+	<button id="LogInButton">Register Account</button>
+	
+	</div>
+
+	</div>
+	
+
+
+	<div class="container" id="Register" style="display:none;">
+		<h1 class="form-title">REGISTER ACCOUNT</h1>
+			<form method="post" action="Register.php">
+	<div class="input-group">
+	
+		<i class="fas fa-user"></i>
+		<input type="text" name="fName" id="fName" placeholder="First Name" required>
+		<label for="fName">Enter your first Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<i class="fas fa-user"></i>
+		<input type="text" name="lName" id="lName" placeholder="Last Name" required>
+		<label for="lName">Enter your last Name</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<i class="fas fa-envelope"></i>
+		<input type="email" name="email" id="email" placeholder="Email" required>
+		<label for="email">Enter your Email</label>
+	
+	</div>
+	
+	<div class="input-group">
+	
+		<i class="fas fa-lock"> </i>
+		<input type="password" name="password" id="password" placeholder="Password" required>
+		<label for="password">Create Password</label>
+	
+	</div>
+	
+		<div class="input-group">
+	
+		<i class="fas fa-lock"> </i>
+		<input type="password" name="password" id="password" placeholder="Password" required>
+		<label for="password">Confirm Password</label>
+	
+	</div>
+		<input type="Submit" class="btn" value="Register" name="Register">
+	
+			</form>
+			
+			
+			
+		
+			
+	
+	<div class="icons" >
+	<i class="fab fa-google"> </i>
+	<i class="fab fa-facebook"> </i>
+	<i class="fab fa-apple"> </i>
+	</div>
+	
+	<div class="links">
+	
+	<p>Already have an account?</p>
+	<button id="RegisterButton">Log In</button>
+	
+	</div>
+
+	</div>
+	
+	
+	
+	
+	<script src="LogIn.js"></script>
+	
+	<script>
+  
+</script>
+	
+</body>
+</html>
